@@ -1,5 +1,6 @@
 package mesapartes.modelo;
 
+import java.util.List;
 import java.util.Locale;
 
 import static mesapartes.modelo.Catalogos.Operacion.*;
@@ -87,6 +88,11 @@ public final class ServicioMesaPartes {
         exigirEstado(expediente, ATENDIDO);
         expediente.registrarCambioEstado(ARCHIVADO, "Expediente archivado");
         return true;
+    }
+
+    public List<Expediente> listarExpedientes(int idRol) {
+        exigirPermiso(idRol, CONSULTAR);
+        return indice.listar();
     }
 
     public Expediente consultarPorCodigo(int idRol, String codigo) {

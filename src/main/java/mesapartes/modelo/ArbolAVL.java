@@ -1,5 +1,8 @@
 package mesapartes.modelo;
 
+import java.util.ArrayList;
+import java.util.List;
+
 final class ArbolAVL {
     private static final class NodoAVL {
         private final String clave;
@@ -22,6 +25,21 @@ final class ArbolAVL {
         }
         raiz = insertar(raiz, expediente);
         return true;
+    }
+
+    List<Expediente> listar() {
+        var expedientes = new ArrayList<Expediente>();
+        recorrerEnOrden(raiz, expedientes);
+        return List.copyOf(expedientes);
+    }
+
+    private void recorrerEnOrden(NodoAVL nodo, List<Expediente> expedientes) {
+        if (nodo == null) {
+            return;
+        }
+        recorrerEnOrden(nodo.izquierdo, expedientes);
+        expedientes.add(nodo.expediente);
+        recorrerEnOrden(nodo.derecho, expedientes);
     }
 
     Expediente buscar(String codigo) {

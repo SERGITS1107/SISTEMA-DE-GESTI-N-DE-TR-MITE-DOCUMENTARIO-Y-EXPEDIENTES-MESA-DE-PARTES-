@@ -36,6 +36,7 @@ public final class ControladorMesaPartes {
             servicio.archivarExpediente(vista.rol(), vista.codigo());
             actualizarFicha("Expediente archivado.");
         });
+        vista.alAbrirHistorial(() -> vista.abrirHistorial(servicio.listarExpedientes(vista.rol())));
         vista.alCambiarRol(this::actualizarPermisos);
         actualizarPermisos();
     }

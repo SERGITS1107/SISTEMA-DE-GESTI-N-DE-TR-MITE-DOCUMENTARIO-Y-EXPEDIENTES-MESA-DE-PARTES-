@@ -51,3 +51,10 @@ en atención y cambia su área y su estado a `DERIVADO`. La bandeja de destino l
 incorpora con la misma prioridad. Un expediente en atención puede observarse,
 atenderse o derivarse. Uno observado puede marcarse como atendido y uno atendido
 puede archivarse.
+
+## Historial de expedientes
+
+Pulsa **Historial de expedientes** en la parte superior de la ventana.
+El filtro **Estado actual** permite ver todos los expedientes o solo los que
+están en un estado determinado. Selecciona una fila para revisar sus movimientos.
+Vuelve a abrir la ventana después de tramitar un expediente para ver su nuevo estado.

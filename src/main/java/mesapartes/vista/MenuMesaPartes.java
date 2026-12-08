@@ -7,6 +7,7 @@ import java.awt.GridBagLayout;
 import java.awt.Insets;
 import java.time.format.DateTimeFormatter;
 import java.util.EnumMap;
+import java.util.List;
 import java.util.Map;
 import javax.swing.BorderFactory;
 import javax.swing.BoxLayout;
@@ -15,6 +16,7 @@ import javax.swing.JComboBox;
 import javax.swing.JComponent;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
+import javax.swing.JOptionPane;
 import javax.swing.JScrollPane;
 import javax.swing.JSplitPane;
 import javax.swing.JTable;
@@ -28,6 +30,7 @@ import mesapartes.modelo.Prioridad;
 
 public final class MenuMesaPartes extends JPanel {
     private final JComboBox<String> rol = opciones(Catalogos.ROLES);
+    private final JButton abrirHistorial = new JButton("Historial de expedientes");
     private final JTextField remitente = new JTextField(16);
     private final JTextField asunto = new JTextField(16);
     private final JComboBox<String> tipo = opciones(Catalogos.TIPOS_TRAMITE);
@@ -61,7 +64,10 @@ public final class MenuMesaPartes extends JPanel {
         etiquetaRol.setLabelFor(rol);
         seleccion.add(etiquetaRol, BorderLayout.WEST);
         seleccion.add(rol, BorderLayout.CENTER);
-        encabezado.add(seleccion, BorderLayout.EAST);
+        var opcionesEncabezado = new JPanel(new java.awt.FlowLayout(java.awt.FlowLayout.TRAILING, 10, 0));
+        opcionesEncabezado.add(seleccion);
+        opcionesEncabezado.add(abrirHistorial);
+        encabezado.add(opcionesEncabezado, BorderLayout.EAST);
         add(encabezado, BorderLayout.NORTH);
 
         var acciones = new JPanel();
@@ -160,6 +166,18 @@ public final class MenuMesaPartes extends JPanel {
 
     public void habilitar(Operacion operacion, boolean permitido) {
         botones.get(operacion).setEnabled(permitido);
+        if (operacion == Operacion.CONSULTAR) {
+            abrirHistorial.setEnabled(permitido);
+        }
+    }
+
+    public void alAbrirHistorial(Runnable accion) {
+        abrirHistorial.addActionListener(evento -> accion.run());
+    }
+
+    public void abrirHistorial(List<Expediente> expedientes) {
+        JOptionPane.showMessageDialog(this, new VistaHistorial(expedientes),
+                "Historial de expedientes", JOptionPane.PLAIN_MESSAGE);
     }
 
     public int rol() { return rol.getSelectedIndex(); }
@@ -203,7 +221,14 @@ public final class MenuMesaPartes extends JPanel {
                 Catalogos.TIPOS_TRAMITE.get(expediente.idTipoTramite()), expediente.prioridad(),
                 Catalogos.AREAS.get(expediente.idAreaActual()), expediente.consultarEstado()));
         detalle.setCaretPosition(0);
+        cargarMovimientos(movimientos, expediente);
+    }
+
+    static void cargarMovimientos(DefaultTableModel movimientos, Expediente expediente) {
         movimientos.setRowCount(0);
+        if (expediente == null) {
+            return;
+        }
         var formato = DateTimeFormatter.ofPattern("dd/MM/uuuu HH:mm:ss");
         for (var movimiento : expediente.recorrerHistorial()) {
             String origen = movimiento.idAreaOrigen() == null
