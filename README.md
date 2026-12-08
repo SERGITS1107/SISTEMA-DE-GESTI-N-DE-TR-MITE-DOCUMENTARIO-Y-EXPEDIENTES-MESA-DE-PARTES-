@@ -1,6 +1,6 @@
 # Sistema de Mesa de Partes
 
-Aplicación Java de consola para registrar, consultar y tramitar expedientes.
+Aplicación de escritorio Java con Swing para registrar, consultar y tramitar expedientes.
 Los expedientes y su historial se conservan en memoria durante la ejecución.
 Cada sesión empieza vacía. El selector de rol simula permisos para las pruebas.
 
@@ -8,8 +8,7 @@ Cada sesión empieza vacía. El selector de rol simula permisos para las pruebas
 
 1. Configura un JDK 17 o posterior en NetBeans.
 2. En **Archivo → Abrir proyecto**, selecciona la carpeta que contiene `pom.xml`.
-3. Pulsa **F6** para ejecutar. Escribe las respuestas en la ventana **Salida**.
-4. Usa `0` en el menú principal para terminar.
+3. Pulsa **F6**. El formulario se abrirá en una ventana independiente de NetBeans.
 
 Desde una terminal con Maven y Java también puedes ejecutar:
 
@@ -25,9 +24,9 @@ java -jar target/mesa-de-partes-1.0.0.jar
 2. Toma el siguiente pendiente de **Mesa de Partes**. Debe aparecer el expediente
    de prioridad **Alta** en estado `EN_ATENCION`.
 3. Deriva ese expediente a **Administración** y tómalo desde esa bandeja.
-4. Registra una observación, marca el expediente como atendido y archívalo.
-5. Consulta su código. Verás el área actual, el estado `ARCHIVADO` y los
-   movimientos en orden de registro.
+4. Escribe una observación y pulsa **Observar**. Luego pulsa **Atender** y **Archivar**.
+5. Pulsa **Consultar** con el código del expediente. La ficha muestra el área
+   actual y el estado `ARCHIVADO`. La tabla presenta los movimientos en orden de registro.
 
 ## Arquitectura y reglas
 
@@ -35,9 +34,9 @@ java -jar target/mesa-de-partes-1.0.0.jar
   por código y rechaza duplicados. Cada área tiene tres colas enlazadas FIFO
   atendidas en orden Alta, Media y Baja. `HistorialExpediente` recorre una lista
   enlazada desde el movimiento inicial hasta el más reciente.
-- **Vista**. `MenuMesaPartes` solicita datos y presenta resultados.
-- **Controlador**. `ControladorMesaPartes` recibe las opciones del menú y
-  coordina la vista y el servicio.
+- **Vista**. `MenuMesaPartes` muestra los formularios, los botones y la tabla de historial.
+- **Controlador**. `ControladorMesaPartes` conecta los botones con el servicio y actualiza
+  la vista según los permisos y el resultado de cada operación.
 
 | Rol | Operaciones |
 | --- | --- |
