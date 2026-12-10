@@ -90,6 +90,12 @@ public final class ServicioMesaPartes {
         return true;
     }
 
+    public Expediente consultarSiguiente(int idRol, int idArea) {
+        exigirPermiso(idRol, CONSULTAR);
+        validarArea(idArea);
+        return bandejas[idArea].consultarSiguiente();
+    }
+
     public List<Expediente> listarExpedientes(int idRol) {
         exigirPermiso(idRol, CONSULTAR);
         return indice.listar();

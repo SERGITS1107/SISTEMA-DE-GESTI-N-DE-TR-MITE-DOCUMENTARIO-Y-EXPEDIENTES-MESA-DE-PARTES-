@@ -1,0 +1,409 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Form version="1.5" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JPanelFormInfo">
+  <AuxValues>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true" />
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1" />
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2" />
+  </AuxValues>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <EmptySpace min="12" pref="12" max="12" attributes="0" />
+          <Group type="103" groupAlignment="0" attributes="0">
+            <Group type="102" attributes="0">
+              <Component id="titulo" min="-2" pref="-1" max="-2" attributes="0" />
+              <EmptySpace min="8" pref="8" max="8" attributes="0" />
+              <Component id="etiquetaRol" min="-2" pref="-1" max="-2" attributes="0" />
+              <EmptySpace min="8" pref="8" max="8" attributes="0" />
+              <Component id="rol" min="-2" pref="150" max="-2" attributes="0" />
+              <EmptySpace min="8" pref="8" max="8" attributes="0" />
+              <Component id="abrirHistorial" min="-2" pref="-1" max="-2" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Group type="102" attributes="0">
+                  <Component id="tituloRegistro" min="-2" pref="-1" max="-2" attributes="0" />
+                </Group>
+                <Group type="102" attributes="0">
+                  <Component id="etiquetaRemitente" min="-2" pref="122" max="-2" attributes="0" />
+                  <EmptySpace min="8" pref="8" max="8" attributes="0" />
+                  <Component id="remitente" min="0" pref="215" max="32767" attributes="0" />
+                </Group>
+                <Group type="102" attributes="0">
+                  <Component id="etiquetaAsunto" min="-2" pref="122" max="-2" attributes="0" />
+                  <EmptySpace min="8" pref="8" max="8" attributes="0" />
+                  <Component id="asunto" min="0" pref="215" max="32767" attributes="0" />
+                </Group>
+                <Group type="102" attributes="0">
+                  <Component id="etiquetaTipo" min="-2" pref="122" max="-2" attributes="0" />
+                  <EmptySpace min="8" pref="8" max="8" attributes="0" />
+                  <Component id="tipo" min="0" pref="215" max="32767" attributes="0" />
+                </Group>
+                <Group type="102" attributes="0">
+                  <Component id="etiquetaPrioridad" min="-2" pref="122" max="-2" attributes="0" />
+                  <EmptySpace min="8" pref="8" max="8" attributes="0" />
+                  <Component id="prioridad" min="0" pref="215" max="32767" attributes="0" />
+                </Group>
+                <Group type="102" attributes="0">
+                  <Component id="registrar" min="-2" pref="-1" max="-2" attributes="0" />
+                </Group>
+                <Group type="102" attributes="0">
+                  <Component id="tituloBandeja" min="-2" pref="-1" max="-2" attributes="0" />
+                </Group>
+                <Group type="102" attributes="0">
+                  <Component id="etiquetaAtencion" min="-2" pref="122" max="-2" attributes="0" />
+                  <EmptySpace min="8" pref="8" max="8" attributes="0" />
+                  <Component id="areaAtencion" min="0" pref="215" max="32767" attributes="0" />
+                </Group>
+                <Group type="102" attributes="0">
+                  <Component id="tomar" min="-2" pref="-1" max="-2" attributes="0" />
+                </Group>
+                <Group type="102" attributes="0">
+                  <Component id="tituloTramite" min="-2" pref="-1" max="-2" attributes="0" />
+                </Group>
+                <Group type="102" attributes="0">
+                  <Component id="etiquetaCodigo" min="-2" pref="122" max="-2" attributes="0" />
+                  <EmptySpace min="8" pref="8" max="8" attributes="0" />
+                  <Component id="codigo" min="0" pref="215" max="32767" attributes="0" />
+                </Group>
+                <Group type="102" attributes="0">
+                  <Component id="etiquetaDestino" min="-2" pref="122" max="-2" attributes="0" />
+                  <EmptySpace min="8" pref="8" max="8" attributes="0" />
+                  <Component id="destino" min="0" pref="215" max="32767" attributes="0" />
+                </Group>
+                <Group type="102" attributes="0">
+                  <Component id="etiquetaObservacion" min="-2" pref="122" max="-2" attributes="0" />
+                  <EmptySpace min="8" pref="8" max="8" attributes="0" />
+                  <Component id="scrollObservacion" min="0" pref="215" max="32767" attributes="0" />
+                </Group>
+                <Group type="102" attributes="0">
+                  <Component id="consultar" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="8" pref="8" max="8" attributes="0" />
+                  <Component id="derivar" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="8" pref="8" max="8" attributes="0" />
+                  <Component id="observar" min="-2" pref="-1" max="-2" attributes="0" />
+                </Group>
+                <Group type="102" attributes="0">
+                  <Component id="atender" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="8" pref="8" max="8" attributes="0" />
+                  <Component id="archivar" min="-2" pref="-1" max="-2" attributes="0" />
+                </Group>
+              </Group>
+              <EmptySpace min="16" pref="16" max="16" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="tituloFicha" min="-2" pref="-1" max="-2" attributes="0" />
+                <Component id="scrollDetalle" min="0" pref="630" max="32767" attributes="0" />
+                <Component id="scrollHistorial" min="0" pref="630" max="32767" attributes="0" />
+              </Group>
+            </Group>
+            <Component id="mensaje" min="0" pref="-1" max="32767" attributes="0" />
+          </Group>
+          <EmptySpace min="12" pref="12" max="12" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <EmptySpace min="12" pref="12" max="12" attributes="0" />
+          <Group type="102" attributes="0">
+            <Group type="103" groupAlignment="0" attributes="0">
+              <Component id="titulo" min="-2" pref="-1" max="-2" attributes="0" />
+              <Component id="etiquetaRol" min="-2" pref="-1" max="-2" attributes="0" />
+              <Component id="rol" min="-2" pref="-1" max="-2" attributes="0" />
+              <Component id="abrirHistorial" min="-2" pref="-1" max="-2" attributes="0" />
+            </Group>
+          </Group>
+          <EmptySpace min="12" pref="12" max="12" attributes="0" />
+          <Group type="103" groupAlignment="0" attributes="0">
+            <Group type="102" attributes="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="tituloRegistro" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="etiquetaRemitente" min="-2" pref="-1" max="-2" attributes="0" />
+                <Component id="remitente" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="etiquetaAsunto" min="-2" pref="-1" max="-2" attributes="0" />
+                <Component id="asunto" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="etiquetaTipo" min="-2" pref="-1" max="-2" attributes="0" />
+                <Component id="tipo" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="etiquetaPrioridad" min="-2" pref="-1" max="-2" attributes="0" />
+                <Component id="prioridad" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="registrar" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="tituloBandeja" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="etiquetaAtencion" min="-2" pref="-1" max="-2" attributes="0" />
+                <Component id="areaAtencion" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="tomar" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="tituloTramite" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="etiquetaCodigo" min="-2" pref="-1" max="-2" attributes="0" />
+                <Component id="codigo" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="etiquetaDestino" min="-2" pref="-1" max="-2" attributes="0" />
+                <Component id="destino" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="etiquetaObservacion" min="-2" pref="-1" max="-2" attributes="0" />
+                <Component id="scrollObservacion" min="-2" pref="65" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="consultar" min="-2" pref="-1" max="-2" attributes="0" />
+                <Component id="derivar" min="-2" pref="-1" max="-2" attributes="0" />
+                <Component id="observar" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="atender" min="-2" pref="-1" max="-2" attributes="0" />
+                <Component id="archivar" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+            </Group>
+            <Group type="102" attributes="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="tituloFicha" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="scrollDetalle" min="-2" pref="135" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="scrollHistorial" min="0" pref="390" max="32767" attributes="0" />
+              </Group>
+            </Group>
+          </Group>
+          <EmptySpace min="8" pref="8" max="8" attributes="0" />
+          <Component id="mensaje" min="-2" pref="-1" max="-2" attributes="0" />
+          <EmptySpace min="12" pref="12" max="12" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="titulo">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Sistema de Mesa de Partes" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="etiquetaRol">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Rol de prueba" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="tituloRegistro">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Registrar expediente" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="etiquetaRemitente">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Remitente" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="etiquetaAsunto">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Asunto" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="etiquetaTipo">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Tipo de trámite" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="etiquetaPrioridad">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Prioridad" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="tituloBandeja">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Bandeja de pendientes" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="etiquetaAtencion">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Área de atención" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="tituloTramite">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Consultar o tramitar" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="etiquetaCodigo">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Código" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="etiquetaDestino">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Área de destino" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="etiquetaObservacion">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Observación" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="tituloFicha">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Expediente seleccionado e historial" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="mensaje">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Seleccione un rol para comenzar." />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="rol">
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;" />
+      </AuxValues>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="tipo">
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;" />
+      </AuxValues>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="areaAtencion">
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;" />
+      </AuxValues>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="destino">
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;" />
+      </AuxValues>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="prioridad">
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;Prioridad&gt;" />
+      </AuxValues>
+    </Component>
+    <Component class="javax.swing.JTextField" name="remitente">
+      <Properties>
+        <Property name="columns" type="int" value="16" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="asunto">
+      <Properties>
+        <Property name="columns" type="int" value="16" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="codigo">
+      <Properties>
+        <Property name="columns" type="int" value="16" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="registrar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Registrar" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="tomar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Tomar siguiente" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="consultar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Consultar" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="derivar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Derivar" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="observar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Observar" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="atender">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Atender" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="archivar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Archivar" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="abrirHistorial">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Historial de expedientes" />
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="scrollObservacion">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component class="javax.swing.JTextArea" name="observacion">
+          <Properties>
+            <Property name="rows" type="int" value="3" />
+            <Property name="lineWrap" type="boolean" value="true" />
+            <Property name="wrapStyleWord" type="boolean" value="true" />
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Container class="javax.swing.JScrollPane" name="scrollDetalle">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component class="javax.swing.JTextArea" name="detalle">
+          <Properties>
+            <Property name="rows" type="int" value="7" />
+            <Property name="lineWrap" type="boolean" value="true" />
+            <Property name="wrapStyleWord" type="boolean" value="true" />
+            <Property name="editable" type="boolean" value="false" />
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Container class="javax.swing.JScrollPane" name="scrollHistorial">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component class="javax.swing.JTable" name="historial">
+          <Properties>
+            <Property name="fillsViewportHeight" type="boolean" value="true" />
+            <Property name="autoResizeMode" type="int" value="0" />
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+  </SubComponents>
+</Form>

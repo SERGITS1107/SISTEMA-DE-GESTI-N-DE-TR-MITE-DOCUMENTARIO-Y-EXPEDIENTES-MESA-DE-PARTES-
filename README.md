@@ -58,3 +58,15 @@ Pulsa **Historial de expedientes** en la parte superior de la ventana.
 El filtro **Estado actual** permite ver todos los expedientes o solo los que
 están en un estado determinado. Selecciona una fila para revisar sus movimientos.
 Vuelve a abrir la ventana después de tramitar un expediente para ver su nuevo estado.
+
+La lista se ordena por prioridad Alta, Media y Baja. El selector **Bandeja de
+pendientes** muestra el siguiente expediente de esa bandeja, aunque el filtro de
+estado lo oculte. Si dos pendientes tienen la misma prioridad, la bandeja
+atiende primero el que ingresó antes en esa área.
+
+## Editar las pantallas en NetBeans
+
+En **Source Packages → mesapartes.vista**, abre `MenuMesaPartes.java` o
+`VistaHistorial.java` y selecciona la pestaña **Diseño (Design)**. Selecciona
+un componente para editarlo en **Propiedades** o arrástralo en el formulario.
+Conserva cada archivo `.form` junto con su archivo `.java`.

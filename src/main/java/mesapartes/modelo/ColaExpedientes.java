@@ -35,6 +35,10 @@ final class ColaExpedientes {
         return expediente;
     }
 
+    Expediente consultarFrente() {
+        return estaVacia() ? null : frente.expediente;
+    }
+
     boolean estaVacia() {
         return frente == null;
     }

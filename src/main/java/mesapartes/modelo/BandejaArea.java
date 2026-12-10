@@ -18,9 +18,19 @@ final class BandejaArea {
     }
 
     Expediente retirarSiguiente() {
+        var cola = primeraColaConPendientes();
+        return cola == null ? null : cola.retirarDelFrente();
+    }
+
+    Expediente consultarSiguiente() {
+        var cola = primeraColaConPendientes();
+        return cola == null ? null : cola.consultarFrente();
+    }
+
+    private ColaExpedientes primeraColaConPendientes() {
         for (ColaExpedientes cola : colas) {
             if (!cola.estaVacia()) {
-                return cola.retirarDelFrente();
+                return cola;
             }
         }
         return null;

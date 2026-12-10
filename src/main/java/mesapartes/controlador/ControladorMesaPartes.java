@@ -36,7 +36,7 @@ public final class ControladorMesaPartes {
             servicio.archivarExpediente(vista.rol(), vista.codigo());
             actualizarFicha("Expediente archivado.");
         });
-        vista.alAbrirHistorial(() -> vista.abrirHistorial(servicio.listarExpedientes(vista.rol())));
+        vista.alAbrirHistorial(this::abrirHistorial);
         vista.alCambiarRol(this::actualizarPermisos);
         actualizarPermisos();
     }
@@ -75,6 +75,12 @@ public final class ControladorMesaPartes {
         }
         vista.mostrarExpediente(expediente);
         vista.mostrarMensaje("Expediente tomado: " + expediente.codigo());
+    }
+
+    private void abrirHistorial() {
+        int rol = vista.rol();
+        var expedientes = servicio.listarExpedientes(rol);
+        vista.abrirHistorial(expedientes, area -> servicio.consultarSiguiente(rol, area));
     }
 
     private void consultar() {
